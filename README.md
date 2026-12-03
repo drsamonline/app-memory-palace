@@ -1,5 +1,11 @@
 # Memory Palace
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-memory-palace — Teaches a memory technique by making you use it, not by explaining it." width="100%">
+</p>
+<!-- visual:end -->
+
 Walk a room to remember. Place things at spots, then recall them in the same order — and a miss is shown
 back **where it belonged**.
 
